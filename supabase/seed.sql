@@ -80,7 +80,7 @@ ON CONFLICT (id) DO NOTHING;
 -- 5. Insertar Ejercicios Planificados para cada Día
 
 -- Lunes: Piernas (cuádriceps)
-INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos)
+INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos_default)
 VALUES
     ('d0000000-0000-0000-0000-000000000001', 'e0000000-0000-0000-0000-000000000001', 1, 3, 8, 12, 90),
     ('d0000000-0000-0000-0000-000000000001', 'e0000000-0000-0000-0000-000000000002', 2, 3, 8, 12, 90),
@@ -90,7 +90,7 @@ VALUES
     ('d0000000-0000-0000-0000-000000000001', 'e0000000-0000-0000-0000-000000000006', 6, 3, 10, 15, 60);
 
 -- Martes: Pecho, hombros y tríceps
-INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos)
+INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos_default)
 VALUES
     ('d0000000-0000-0000-0000-000000000002', 'e0000000-0000-0000-0000-000000000007', 1, 3, 8, 12, 90),
     ('d0000000-0000-0000-0000-000000000002', 'e0000000-0000-0000-0000-000000000008', 2, 3, 8, 12, 90),
@@ -99,7 +99,7 @@ VALUES
     ('d0000000-0000-0000-0000-000000000002', 'e0000000-0000-0000-0000-000000000011', 5, 3, 12, 15, 60);
 
 -- Miércoles: Piernas (glúteos y femorales)
-INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos)
+INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos_default)
 VALUES
     ('d0000000-0000-0000-0000-000000000003', 'e0000000-0000-0000-0000-000000000012', 1, 3, 8, 12, 90),
     ('d0000000-0000-0000-0000-000000000003', 'e0000000-0000-0000-0000-000000000013', 2, 3, 8, 12, 90),
@@ -109,7 +109,7 @@ VALUES
     ('d0000000-0000-0000-0000-000000000003', 'e0000000-0000-0000-0000-000000000017', 6, 3, 12, 20, 60);
 
 -- Jueves: Espalda, bíceps y abdomen
-INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos)
+INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos_default)
 VALUES
     ('d0000000-0000-0000-0000-000000000004', 'e0000000-0000-0000-0000-000000000018', 1, 3, 8, 12, 90),
     ('d0000000-0000-0000-0000-000000000004', 'e0000000-0000-0000-0000-000000000019', 2, 3, 8, 12, 90),
@@ -119,7 +119,7 @@ VALUES
     ('d0000000-0000-0000-0000-000000000004', 'e0000000-0000-0000-0000-000000000023', 6, 3, 12, 15, 60);
 
 -- Viernes: Piernas completas
-INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos)
+INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos_default)
 VALUES
     ('d0000000-0000-0000-0000-000000000005', 'e0000000-0000-0000-0000-000000000024', 1, 3, 8, 12, 90),
     ('d0000000-0000-0000-0000-000000000005', 'e0000000-0000-0000-0000-000000000013', 2, 3, 8, 12, 90),
@@ -130,7 +130,7 @@ VALUES
     ('d0000000-0000-0000-0000-000000000005', 'e0000000-0000-0000-0000-000000000026', 7, 3, 10, 15, 45);
 
 -- Sábado: Tren superior ligero + cardio moderado
-INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos)
+INSERT INTO public.planned_exercises (training_day_id, exercise_id, orden_en_dia, series_objetivo, reps_min, reps_max, descanso_segundos_default)
 VALUES
     ('d0000000-0000-0000-0000-000000000006', 'e0000000-0000-0000-0000-000000000027', 1, 2, 10, 15, 60),
     ('d0000000-0000-0000-0000-000000000006', 'e0000000-0000-0000-0000-000000000028', 2, 2, 10, 15, 60),

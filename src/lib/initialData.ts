@@ -276,7 +276,7 @@ export const INITIAL_EXERCISES: Ejercicio[] = [
 ];
 
 export const INITIAL_PLAN: PlanEntrenamiento = {
-  id: 'p0000000-0000-0000-0000-000000000001',
+  id: 'a0000000-0000-0000-0000-000000000001',
   user_id: '00000000-0000-0000-0000-000000000001',
   nombre: 'Plan Base — Recomp (6 días)',
   descripcion: 'Rutina optimizada de 6 días para recomposición corporal: desarrollo enfático de tren inferior (piernas y glúteos) y reducción de grasa abdominal con soporte de sobrecarga progresiva.',
@@ -286,7 +286,7 @@ export const INITIAL_PLAN: PlanEntrenamiento = {
   dias: [
     {
       id: 'd0000000-0000-0000-0000-000000000001',
-      plan_id: 'p0000000-0000-0000-0000-000000000001',
+      plan_id: 'a0000000-0000-0000-0000-000000000001',
       dia_semana: 1,
       nombre: 'Lunes — Piernas: cuádriceps',
       orden: 1,
@@ -362,7 +362,7 @@ export const INITIAL_PLAN: PlanEntrenamiento = {
     },
     {
       id: 'd0000000-0000-0000-0000-000000000002',
-      plan_id: 'p0000000-0000-0000-0000-000000000001',
+      plan_id: 'a0000000-0000-0000-0000-000000000001',
       dia_semana: 2,
       nombre: 'Martes — Pecho, hombros y tríceps',
       orden: 2,
@@ -427,7 +427,7 @@ export const INITIAL_PLAN: PlanEntrenamiento = {
     },
     {
       id: 'd0000000-0000-0000-0000-000000000003',
-      plan_id: 'p0000000-0000-0000-0000-000000000001',
+      plan_id: 'a0000000-0000-0000-0000-000000000001',
       dia_semana: 3,
       nombre: 'Miércoles — Piernas: glúteos y femorales',
       orden: 3,
@@ -503,7 +503,7 @@ export const INITIAL_PLAN: PlanEntrenamiento = {
     },
     {
       id: 'd0000000-0000-0000-0000-000000000004',
-      plan_id: 'p0000000-0000-0000-0000-000000000001',
+      plan_id: 'a0000000-0000-0000-0000-000000000001',
       dia_semana: 4,
       nombre: 'Jueves — Espalda, bíceps y abdomen',
       orden: 4,
@@ -579,7 +579,7 @@ export const INITIAL_PLAN: PlanEntrenamiento = {
     },
     {
       id: 'd0000000-0000-0000-0000-000000000005',
-      plan_id: 'p0000000-0000-0000-0000-000000000001',
+      plan_id: 'a0000000-0000-0000-0000-000000000001',
       dia_semana: 5,
       nombre: 'Viernes — Piernas completas',
       orden: 5,
@@ -666,7 +666,7 @@ export const INITIAL_PLAN: PlanEntrenamiento = {
     },
     {
       id: 'd0000000-0000-0000-0000-000000000006',
-      plan_id: 'p0000000-0000-0000-0000-000000000001',
+      plan_id: 'a0000000-0000-0000-0000-000000000001',
       dia_semana: 6,
       nombre: 'Sábado — Tren superior ligero + cardio',
       orden: 6,

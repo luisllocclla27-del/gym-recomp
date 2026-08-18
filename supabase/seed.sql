@@ -57,7 +57,7 @@ ON CONFLICT (id) DO NOTHING;
 -- 3. Insertar Plan de Entrenamiento Base
 INSERT INTO public.plans (id, user_id, nombre, descripcion, objetivo, es_activo)
 VALUES (
-    'p0000000-0000-0000-0000-000000000001',
+    'a0000000-0000-0000-0000-000000000001',
     '00000000-0000-0000-0000-000000000001',
     'Plan Base — Recomp (6 días)',
     'Rutina optimizada de 6 días para recomposición corporal: desarrollo enfático de tren inferior (piernas y glúteos) y reducción de grasa abdominal con soporte de sobrecarga progresiva.',
@@ -69,12 +69,12 @@ ON CONFLICT (id) DO NOTHING;
 -- 4. Insertar los 6 Días de Entrenamiento
 INSERT INTO public.training_days (id, plan_id, dia_semana, nombre, orden, notas_dia)
 VALUES
-    ('d0000000-0000-0000-0000-000000000001', 'p0000000-0000-0000-0000-000000000001', 1, 'Lunes — Piernas: cuádriceps', 1, 'Enfoque en tensión mecánica sobre cuádriceps y activación central.'),
-    ('d0000000-0000-0000-0000-000000000002', 'p0000000-0000-0000-0000-000000000001', 2, 'Martes — Pecho, hombros y tríceps', 2, 'Empujes controlados y aislamiento lateral de hombro.'),
-    ('d0000000-0000-0000-0000-000000000003', 'p0000000-0000-0000-0000-000000000001', 3, 'Miércoles — Piernas: glúteos y femorales', 3, 'Máxima bisagra de cadera y estímulo a isquios y glúteos.'),
-    ('d0000000-0000-0000-0000-000000000004', 'p0000000-0000-0000-0000-000000000001', 4, 'Jueves — Espalda, bíceps y abdomen', 4, 'Tracciones verticales y horizontales más flexión espinal.'),
-    ('d0000000-0000-0000-0000-000000000005', 'p0000000-0000-0000-0000-000000000001', 5, 'Viernes — Piernas completas', 5, 'Sesión intensa combinada de tren inferior y estabilidad lateral.'),
-    ('d0000000-0000-0000-0000-000000000006', 'p0000000-0000-0000-0000-000000000001', 6, 'Sábado — Tren superior ligero + cardio', 6, 'Bombeo de torso sin fatiga residual y 20-30 min de cardio zona 2.')
+    ('d0000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001', 1, 'Lunes — Piernas: cuádriceps', 1, 'Enfoque en tensión mecánica sobre cuádriceps y activación central.'),
+    ('d0000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000001', 2, 'Martes — Pecho, hombros y tríceps', 2, 'Empujes controlados y aislamiento lateral de hombro.'),
+    ('d0000000-0000-0000-0000-000000000003', 'a0000000-0000-0000-0000-000000000001', 3, 'Miércoles — Piernas: glúteos y femorales', 3, 'Máxima bisagra de cadera y estímulo a isquios y glúteos.'),
+    ('d0000000-0000-0000-0000-000000000004', 'a0000000-0000-0000-0000-000000000001', 4, 'Jueves — Espalda, bíceps y abdomen', 4, 'Tracciones verticales y horizontales más flexión espinal.'),
+    ('d0000000-0000-0000-0000-000000000005', 'a0000000-0000-0000-0000-000000000001', 5, 'Viernes — Piernas completas', 5, 'Sesión intensa combinada de tren inferior y estabilidad lateral.'),
+    ('d0000000-0000-0000-0000-000000000006', 'a0000000-0000-0000-0000-000000000001', 6, 'Sábado — Tren superior ligero + cardio', 6, 'Bombeo de torso sin fatiga residual y 20-30 min de cardio zona 2.')
 ON CONFLICT (id) DO NOTHING;
 
 -- 5. Insertar Ejercicios Planificados para cada Día
